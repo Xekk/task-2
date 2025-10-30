@@ -1,0 +1,66 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: #000;
+}
+
+/* Section styling */
+.parallax-section {
+  position: relative;
+  width: 100%;
+  height: 150vh; /* enough height for scroll */
+  overflow: hidden;
+  margin-bottom: 50px;
+}
+
+/* Parallax layers common style */
+.parallax-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  pointer-events: none;
+  transform: translateY(0);
+}
+
+/* Content style */
+.content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  top: 40%;
+  transform: translateY(-40%);
+  background: rgba(0,0,0,0.5);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+/* Section 1 images */
+.layer1-back   { background-image: url('https://images.pexels.com/photos/322545/pexels-photo-322545.jpeg'); }
+.layer1-middle { background-image: url('https://images.pexels.com/photos/169961/pexels-photo-169961.jpeg'); }
+.layer1-front  { background-image: url('https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg'); }
+
+/* Section 2 images */
+.layer2-back   { background-image: url('https://images.pexels.com/photos/531321/pexels-photo-531321.jpeg'); }
+.layer2-middle { background-image: url('https://images.pexels.com/photos/327482/pexels-photo-327482.jpeg'); }
+.layer2-front  { background-image: url('https://images.pexels.com/photos/33109/pexels-photo.jpg'); }
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.2rem;
+}
